@@ -6,4 +6,4 @@
 
 [02.更换国内源](https://github.com/MikeFish52/raspberry.wiki.git)
 
-[03.无线AP搭建](https://github.com/MikeFish52/raspberry.wiki.git)
+[03.无线AP改装](https://github.com/MikeFish52/raspberry.wiki.git)
